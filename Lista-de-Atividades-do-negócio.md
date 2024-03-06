@@ -1,4 +1,4 @@
-# Cliente
+## Cliente
 
 [+] Acessa o site da WorkAround e realiza o cadastro como cliente, fornecendo informações pessoais e detalhes de contato.
 
@@ -30,7 +30,7 @@
 
 
 
-# Prestador de serviço
+## Prestador de serviço
 
 [+] Acessa o site da WorkAround e realiza o cadastro como prestador, fornecendo informações pessoais e detalhes de contato, currículo, e qual tipo de serviço deseja prestar.
 
@@ -52,7 +52,7 @@ Badges exclusivas que melhoram o conhecimento sobre o prestador e mostram a parc
 [+] Atualização do perfil do prestador conforme seu tempo de uso do site , trabalhos feitos e notas dos clientes. 
 
 
-# WorkAround
+## WorkAround
 
 [+] Fornecimento do site que coloca os clientes e os prestadores de serviços para se comunicarem de forma mais rápida e eficiente.
 

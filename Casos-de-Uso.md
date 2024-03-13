@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/vichelly/WorkAround_B2C/master/casosDeUso/Casos_de_uso.drawio.png)
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/casosDeUso/WhatsApp%20Image%202024-03-13%20at%2011.52.21.jpeg?raw=true)

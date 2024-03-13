@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/vichelly/WorkAround_B2C/master/casosDeUso/Casos_de_uso.drawio.png)

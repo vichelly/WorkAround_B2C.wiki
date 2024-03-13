@@ -1,4 +1,4 @@
-![https://github.com/vichelly/WorkAround_B2C/blob/master/EspecificaCasosUso/WhatsApp%20Image%202024-03-13%20at%2011.22.02.jpeg?raw=true](1)
+![1](https://github.com/vichelly/WorkAround_B2C/blob/master/EspecificaCasosUso/WhatsApp%20Image%202024-03-13%20at%2011.22.02.jpeg?raw=true)
 
 
 ![2](https://github.com/vichelly/WorkAround_B2C/blob/master/EspecificaCasosUso/WhatsApp%20Image%202024-03-13%20at%2011.22.02%20(1).jpeg?raw=true)

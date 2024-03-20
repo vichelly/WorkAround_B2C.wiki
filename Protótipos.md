@@ -2,11 +2,11 @@
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/inicial.jpg)
 
-## Menu // Buscas
+## Menu / Buscas
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/menuEbusca.jpg)
 
-## Perfil do Worker e Avaliações
+## Perfil do Worker / Avaliações
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/PerfilWor.jpg)
 
@@ -18,7 +18,7 @@
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/Cliente.jpg)
 
-## Meus Pedidos (cliente) / Meus serviços Worker / Descrição do pedido
+## Meus Pedidos (v. cliente) / Meus serviços (v. worker) / Descrição do pedido
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/MeusPedidos.jpg)
 

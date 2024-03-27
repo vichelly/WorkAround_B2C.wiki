@@ -33,3 +33,7 @@
 ## Avaliação Worker / Cliente
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/figma/avaliacao.jpg)
+
+## Assinatura Premium
+
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/Captura%20de%20tela%202024-03-27%20195055.png)

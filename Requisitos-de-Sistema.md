@@ -23,6 +23,10 @@ Mecanismo que permite aos clientes fornecerem avaliações e feedbacks sobre os 
 Capacidade de enviar notificações automáticas para clientes e trabalhadores sobre confirmações de agendamento, alterações nos serviços, feedbacks recebidos, entre outros.
 
 
+
+
+
+
 # Os requisitos não funcionais do sistema.
 
 

@@ -42,7 +42,8 @@ Deve ser implementada uma segurança robusta para proteger os dados pessoais dos
 O sistema deve ser altamente confiável, minimizando o tempo de inatividade e garantindo que os serviços estejam disponíveis de forma consistente para os usuários.
 
 <br/>
-## Restrições Técnicas:
+
+##  Restrições Técnicas:
 
 ### Compatibilidade: 
 O sistema deve ser compatível com uma variedade de dispositivos e navegadores web populares, garantindo uma experiência consistente para todos os usuários, independentemente do dispositivo ou plataforma que estão usando.

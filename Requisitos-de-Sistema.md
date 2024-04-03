@@ -2,22 +2,22 @@
 
 
 ## Registro de Clientes e Trabalhadores: 
-Todos os clientes precisaram se cadastrar na plataforma para poder solicitar os serviços domésticos, tal como todos os trabalhadores necessitarão de um registro para ofertar os seus serviços;  
+Todos os clientes precisaram se cadastrar na plataforma para poder solicitar os serviços domésticos, tal como todos os trabalhadores necessitarão de um registro para ofertar os seus serviços.
 
 ## Perfil do Cliente e Trabalhador: 
-Esse serviço permite que os clientes possam criar um perfil de informações pessoais e preferências de serviço e, por outro lado, o trabalhador poderá criar um perfil com as principais informações de suas habilidades, histórico e disponibilidade; 
+Esse serviço permite que os clientes possam criar um perfil de informações pessoais e preferências de serviço e, por outro lado, o trabalhador poderá criar um perfil com as principais informações de suas habilidades, histórico e disponibilidade. 
 
 ## Pesquisa e Seleção de Serviços: 
-Para possibilitar ao cliente efetuar a procura dos variados serviços ofertados na plataforma, inclusive, visualizar e escolher o melhor trabalhador para o serviço; – Agendamento de Serviço: Aqui, os clientes poderão agendar os serviços postos por trabalhadores que estejam disponíveis em reuniões a serem confirmadas entre ambos. Tanto cliente quanto trabalhador poderão recusar a reunião; 
+Para possibilitar ao cliente efetuar a procura dos variados serviços ofertados na plataforma, inclusive, visualizar e escolher o melhor trabalhador para o serviço; – Agendamento de Serviço: Aqui, os clientes poderão agendar os serviços postos por trabalhadores que estejam disponíveis em reuniões a serem confirmadas entre ambos. Tanto cliente quanto trabalhador poderão recusar a reunião.
 
 ## Gestão de horários: 
 Tal Solução dá a oportunidade aos trabalhadores selecionarem o momento que dispõe para ofertar seus serviços, tais como indicarem os horários nos quais não estão disponíveis.
 
 ## Pagamentos Online: 
-Sistema integrado de pagamento que permite aos clientes efetuarem pagamentos online de forma segura após a conclusão dos serviços;
+Sistema integrado de pagamento que permite aos clientes efetuarem pagamentos online de forma segura após a conclusão dos serviços.
 
 ## Avaliações e Feedbacks: 
-Mecanismo que permite aos clientes fornecerem avaliações e feedbacks sobre os serviços prestados pelos trabalhadores, contribuindo para a reputação e transparência da plataforma;
+Mecanismo que permite aos clientes fornecerem avaliações e feedbacks sobre os serviços prestados pelos trabalhadores, contribuindo para a reputação e transparência da plataforma.
 
 ## Notificações: 
 Capacidade de enviar notificações automáticas para clientes e trabalhadores sobre confirmações de agendamento, alterações nos serviços, feedbacks recebidos, entre outros.

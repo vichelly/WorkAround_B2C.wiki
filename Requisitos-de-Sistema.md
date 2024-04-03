@@ -1,7 +1,7 @@
 # Os requisitos funcionais
 
 
-# #Registro de Clientes e Trabalhadores: 
+## Registro de Clientes e Trabalhadores: 
 Todos os clientes precisaram se cadastrar na plataforma para poder solicitar os serviços domésticos, tal como todos os trabalhadores necessitarão de um registro para ofertar os seus serviços;  
 
 ## Perfil do Cliente e Trabalhador: 

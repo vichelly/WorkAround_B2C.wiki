@@ -1,5 +1,5 @@
 # Os requisitos funcionais
-
+<br/><br/>
 
 ## Registro de Clientes e Trabalhadores: 
 Todos os clientes precisaram se cadastrar na plataforma para poder solicitar os serviços domésticos, tal como todos os trabalhadores necessitarão de um registro para ofertar os seus serviços.
@@ -22,10 +22,10 @@ Mecanismo que permite aos clientes fornecerem avaliações e feedbacks sobre os 
 ## Notificações: 
 Capacidade de enviar notificações automáticas para clientes e trabalhadores sobre confirmações de agendamento, alterações nos serviços, feedbacks recebidos, entre outros.
 
-<br/><br/><br/>
+<br/><br/><br/><br/>
 
 # Os requisitos não funcionais do sistema.
-
+<br/><br/>
 
 ## Características de Qualidade do Software:
 
@@ -41,7 +41,7 @@ Deve ser implementada uma segurança robusta para proteger os dados pessoais dos
 ### Confiabilidade: 
 O sistema deve ser altamente confiável, minimizando o tempo de inatividade e garantindo que os serviços estejam disponíveis de forma consistente para os usuários.
 
-
+<br/>
 ## Restrições Técnicas:
 
 ### Compatibilidade: 
@@ -53,9 +53,9 @@ Deve ser projetado com capacidade de escalabilidade, permitindo que o sistema cr
 ### Manutenibilidade:
 O sistema deve ser desenvolvido de forma modular e bem documentada, facilitando futuras atualizações, correções de bugs e manutenção contínua do software sem interrupções significativas nos serviços oferecidos aos usuários.
 
-
+<br/><br/><br/><br/>
 # Stakeholders
-
+<br/><br/>
 ## Clientes: 
 São os usuários finais que estão procurando por serviços domésticos. Eles serão afetados pela facilidade de uso da plataforma, pela qualidade dos serviços prestados pelos trabalhadores cadastrados e pela eficácia do sistema de agendamento e pagamento online. Os clientes esperam uma experiência conveniente, confiável e segura ao utilizar a plataforma.
 
@@ -65,8 +65,8 @@ São os prestadores de serviços domésticos que se registram na plataforma para
 ## Administradores da Plataforma/ Equipe de TI: 
 São responsáveis pela operação e manutenção da plataforma WorkAround. Eles serão afetados pela eficácia das ferramentas de gerenciamento do sistema, pela qualidade do suporte aos clientes e trabalhadores, e pelo cumprimento de requisitos legais e regulamentares relacionados à operação da plataforma. Os administradores esperam uma plataforma que seja fácil de administrar, escalável e que cumpra os padrões de segurança e privacidade de dados.
 
-##Parceiros de Pagamento: 
+## Parceiros de Pagamento: 
 São as entidades responsáveis por processar os pagamentos online feitos pelos clientes. Eles serão afetados pela integração eficaz do sistema de pagamento com a plataforma WorkAround, pela segurança das transações financeiras e pelo cumprimento de regulamentações de pagamentos online. Os parceiros de pagamento esperam uma integração suave e segura que garanta uma experiência de pagamento sem problemas para os clientes.
 
-##Reguladores e Autoridades: 
+## Reguladores e Autoridades: 
 São entidades governamentais ou reguladoras responsáveis por supervisionar e garantir a conformidade da plataforma com as leis e regulamentos locais, especialmente no que diz respeito à proteção de dados, direitos do consumidor e regulamentações de pagamento online. Eles serão afetados pela conformidade da plataforma com os requisitos legais e regulamentares aplicáveis e pela transparência nas operações da plataforma. Os reguladores esperam que a plataforma cumpra todas as regulamentações relevantes e proteja os interesses dos consumidores e prestadores de serviços.

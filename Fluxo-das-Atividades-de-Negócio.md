@@ -6,19 +6,19 @@
 
 ## Processos
 
-![fluxograma processo](https://github.com/vichelly/WorkAround_B2C/blob/master/flowchart/fluxoprocesso.jpeg?raw=true)
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/Altera02.jpeg)
 
 
 
 ## Avaliação
 
-![](https://github.com/vichelly/WorkAround_B2C/blob/master/flowchart/Processo.png?raw=true)
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/Altera01.jpeg)
 
 
 
 ## Pagamento
 
-![](https://github.com/vichelly/WorkAround_B2C/blob/master/flowchart/Pagamento.png?raw=true)
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/Altera03.jpeg)
 
 
 

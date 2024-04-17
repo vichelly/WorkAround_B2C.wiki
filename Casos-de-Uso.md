@@ -1,1 +1,1 @@
-![](https://github.com/vichelly/WorkAround_B2C/blob/master/casosDeUso/casostrue.png)
+![](https://github.com/vichelly/WorkAround_B2C/blob/master/caso%20de%20uso%20atualizado.png)

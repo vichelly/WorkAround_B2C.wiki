@@ -10,7 +10,7 @@
 
 
 
-## Processo e Avaliação
+## Avaliação
 
 ![](https://github.com/vichelly/WorkAround_B2C/blob/master/flowchart/Processo.png?raw=true)
 

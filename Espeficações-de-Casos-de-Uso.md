@@ -38,7 +38,7 @@
 | *Fluxo Alternativo* | 6. O cliente é contatado a partir da aceitação do formúlario postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
 | *Fluxo de Exceção* | 7. O cliente seleciona uma data e/ou horario indisponiveis para o Worker. <br>8.1. O cliente decide não querer mais agendar um serviço com o Worker selecionado <br>8.2. Retorna ao UC-03 Procurar Serviços - Fluxo Principal |
 
-| Identificação | UC-05 Avaliar Resumo serviço |
+| Identificação | UC-05 Verificar Serviço |
 | ---------------- | ------------------------------ |
 | *Função* | Analisar o resumo/formulário do cliente |
 | *Atores* | Worker |
@@ -68,7 +68,7 @@
 | *Fluxo Alternativo* | 7. O Worker fornece a descrição dos custos adicionais <br>8. O Worker envia ao cliente o orçamento final, já com os custos adicionais e sua descrição <br>9. O cliente verifica o custo final junto a descrição das cobranças adicionais <br>10. Retorna ao item 2 do Fluxo Principal |
 | *Fluxo de Exceção* | 11.1. O Worker não ter finalizado o serviço <br> Retorna ao item 1 do fluxo principal <br> 12.1. O cliente não aceitar os custos adicionais cobrados pelo Worker <br> 12.2. O cartão do cliente não funcionar na hora de realizar o pagamento <br> 12.3. Vai até UC-08 Avaliação e Report |
 
-| Identificação | UC-08 Avaliação Serviço Prestado |
+| Identificação | UC-08 Avaliação e Report |
 | ---------------- | ------------------------------ |
 | *Função* | Avaliar ou reportar Worker/Cliente |
 | *Atores* | Worker e cliente |

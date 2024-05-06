@@ -14,9 +14,9 @@
 | *Atores* | Cliente e Worker |
 | *Pré-Condição* | - |
 | *Pós-Condição* | Acesso a conta pessoal do usuário |
-| *Fluxo Principal* | 1. O cliente/Worker acessa a pagina de login do app <br>2. O sistema requisita e-mail e senha <br>3. O cliente/Worker fornece as informações requisitadas <br>4. O sistema faz a verificação dos dados fornecidos e concede acesso ao usuário |
-| *Fluxo Alternativo* | 5.1. O cliente/Worker acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>5.2. Retorna ao passo 4 do fluxo principal |
-| *Fluxo de Exceção* | 6.1. O sistema informa que as credencias inseridas são invalidas <br>6.2. O cliente/Worker corrige e informa os dados corretos <br>6.3. Retorna ao passo 4 do Fluxo Principal |
+| *Fluxo Principal* | 1c. O cliente acessa a pagina de login do app <br>2c. O sistema requisita e-mail e senha <br>3c. O cliente fornece as informações requisitadas <br>4c. O sistema faz a verificação dos dados fornecidos e concede acesso ao usuário <br><br> 1w. O Worker acessa a pagina de login do app <br>2w. O sistema requisita e-mail e senha <br>3w. O Worker fornece as informações requisitadas <br>4w. O sistema faz a verificação dos dados fornecidos e concede acesso ao usuário|
+| *Fluxo Alternativo* | 1a.c O cliente acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.c Retorna ao passo 4 do fluxo principal <br><br> 1a.w O Worker acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.w Retorna ao passo 4 do fluxo principal|
+| *Fluxo de Exceção* | 1e.c O sistema informa que as credencias inseridas são invalidas <br>2e.c O cliente corrige e informa os dados corretos <br>3e.c Retorna ao passo 4 do Fluxo Principal <br><br>1e.w O sistema informa que as credencias inseridas são invalidas <br>2e.w O Worker corrige e informa os dados corretos <br>3e.w Retorna ao passo 4 do Fluxo Principal |
 
 | Identificação | UC-03 Procurar Serviços |
 | ---------------- | ------------------------------ |
@@ -35,8 +35,8 @@
 | *Pré-Condição* | Cliente deve ter selecionado um Worker |
 | *Pós-Condição* | Acesso a agenda do Worker |
 | *Fluxo Principal* | 1. O cliente acessa a agenda do Worker <br>2. O sistema informa por meio de um calendario as datas e horarios de disponibilidade do Worker <br>3. O cliente seleciona a(s) data(s) e hora(s) desejada(s) <br>4. O cliente faz um breve resumo sobre o serviço que deseja que seja feito, com opção de inserir imagens caso necessario <br>5. O sistema envia ao Worker as informações sobre o serviço que o cliente quer contratar |
-| *Fluxo Alternativo* | 6. O cliente é contatado a partir da aceitação do formúlario postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
-| *Fluxo de Exceção* | 7. O cliente seleciona uma data e/ou horario indisponiveis para o Worker. <br>8.1. O cliente decide não querer mais agendar um serviço com o Worker selecionado <br>8.2. Retorna ao UC-03 Procurar Serviços - Fluxo Principal |
+| *Fluxo Alternativo* | 1a. O cliente é contatado a partir da aceitação do formulário postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
+| *Fluxo de Exceção* | 1e. O cliente seleciona uma data e/ou horário indisponíveis para o Worker. <br>2e. Retorna ao passo 3 do fluxo principal |
 
 | Identificação | UC-05 Verificar Serviço |
 | ---------------- | ------------------------------ |
@@ -46,7 +46,7 @@
 | *Pós-Condição* | Acesso ao formulário / resumo do cliente |
 | *Fluxo Principal* | 1. O Worker recebe o resumo enviado pelo cliente que deseja contratar seus serviços <br>2. O Worker acessa e verifica o resumo <br>3. O Worker aceita o serviço |
 | *Fluxo Alternativo* | 4.1. O Worker Premium acessa o formulário que escolheu de certo cliente <br>4.2. O Worker verifica o formulário <br>4.3 Retorna ao item 3 do Fluxo Principal |
-| *Fluxo de Exceção* | 5.1. O Worker não aceitar o pedido de serviço do cliente. <br> 5.2. O Worker Premium decidir não pegar o serviço que encontrou <br>5.3 O Worker não responder ao pedido do cliente dentro de 24 horas|
+| *Fluxo de Exceção* | 5.1. O Worker não aceitar o pedido de serviço do cliente. <br> 5.2. O Worker Premium decidir não pegar o serviço que encontrou <br>5.3 O Worker não responder ao pedido do cliente dentro de 24 horas |
 
 | Identificação | UC-06 Orçamento |
 | ---------------- | ------------------------------ |

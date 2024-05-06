@@ -15,8 +15,8 @@
 | *Pré-Condição* | - |
 | *Pós-Condição* | Acesso a conta pessoal do usuário |
 | *Fluxo Principal* | 1c. O cliente acessa a pagina de login do app <br>2c. O sistema requisita e-mail e senha <br>3c. O cliente fornece as informações requisitadas <br>4c. O sistema faz a verificação dos dados fornecidos e concede acesso ao usuário <br><br> 1w. O Worker acessa a pagina de login do app <br>2w. O sistema requisita e-mail e senha <br>3w. O Worker fornece as informações requisitadas <br>4w. O sistema faz a verificação dos dados fornecidos e concede acesso ao usuário|
-| *Fluxo Alternativo* | 1a.c O cliente acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.c Retorna ao passo 4 do fluxo principal <br><br> 1a.w O Worker acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.w Retorna ao passo 4 do fluxo principal|
-| *Fluxo de Exceção* | 1e.c O sistema informa que as credencias inseridas são invalidas <br>2e.c O cliente corrige e informa os dados corretos <br>3e.c Retorna ao passo 4 do Fluxo Principal <br><br>1e.w O sistema informa que as credencias inseridas são invalidas <br>2e.w O Worker corrige e informa os dados corretos <br>3e.w Retorna ao passo 4 do Fluxo Principal |
+| *Fluxo Alternativo* | 1a.c O cliente acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.c Retorna ao passo 4c do fluxo principal <br><br> 1a.w O Worker acessa a conta a partir de sua conta do Google, Apple ou Facebook <br>2a.w Retorna ao passo 4w do fluxo principal|
+| *Fluxo de Exceção* | 1e.c O sistema informa que as credencias inseridas são invalidas <br>2e.c O cliente corrige e informa os dados corretos <br>3e.c Retorna ao passo 4c do Fluxo Principal <br><br>1e.w O sistema informa que as credencias inseridas são invalidas <br>2e.w O Worker corrige e informa os dados corretos <br>3e.w Retorna ao passo 4w do Fluxo Principal |
 
 | Identificação | UC-03 Procurar Serviços |
 | ---------------- | ------------------------------ |

@@ -26,7 +26,7 @@
 | *Pós-Condição* | Acessar catalogo para procura de serviços |
 | *Fluxo Principal* | 1c. O cliente acessa o catalogo de serviços <br>2c. O cliente filtra pelo serviço que esta procurando <br>3c. O cliente seleciona o perfil do Worker que mais lhe interessou <br>4c. O sistema fornece ao cliente acesso ao perfil do Worker <br><br>1w. O Worker Premium acessa o catalogo de serviços sendo requisitados por clientes que sejam compatíveis com sua área de atuação  <br>2w. O Worker filtra pelo tipo de serviço que deseja fornecer <br>3w. O Worker seleciona o perfil do contratante do serviço que mais lhe interessou  <br>4w. O sistema fornece ao Worker acesso ao perfil do cliente |
 | *Fluxo Alternativo* | 1a. O cliente acessa seu perfil e seleciona a opção Serviços Postados <br>2a. Dentro de Serviços Postados, o cliente seleciona o + no canto da tela <br>3a. O cliente cria um formulário detalhado, especificando o serviço que ele precisa que seja feito, assim como datas e horas de disponibilidade <br>4a. O sistema posta o formulário do cliente para que Workers Premium possam ver <br>5a. Retorna ao passo 1 do fluxo principal |
-| *Fluxo de Exceção* | 1e.c. O cliente escolhe algum tipo de serviço que não haja nenhum Worker realizando <br>2e.c. Retorna ao passo 1c do Fluxo Principal <br><br>1e.w. O Worker Premium acessa a parte de serviços postado e não ter nenhum serviço para sua área de atuação <br>2e.w. Retorna ao passo 1w do Fluxo Principal |
+| *Fluxo de Exceção* | 1e.c. O cliente escolhe algum tipo de serviço que não haja nenhum Worker realizando <br>2e.c. Retorna ao passo 1c do Fluxo Principal <br><br>1e.w. O Worker Premium acessa a parte de serviços postado e não haja nenhum serviço para sua área de atuação <br>2e.w. Retorna ao passo 1w do Fluxo Principal |
 
 | Identificação | UC-04 Agendar Serviço |
 | ---------------- | ------------------------------ |
@@ -34,19 +34,19 @@
 | *Atores* | Cliente |
 | *Pré-Condição* | Cliente deve ter selecionado um Worker |
 | *Pós-Condição* | Acesso a agenda do Worker |
-| *Fluxo Principal* | 1. O cliente acessa a agenda do Worker <br>2. O sistema informa por meio de um calendario as datas e horarios de disponibilidade do Worker <br>3. O cliente seleciona a(s) data(s) e hora(s) desejada(s) <br>4. O cliente faz um breve resumo sobre o serviço que deseja que seja feito, com opção de inserir imagens caso necessario <br>5. O sistema envia ao Worker as informações sobre o serviço que o cliente quer contratar |
-| *Fluxo Alternativo* | 1a. O cliente é contatado a partir da aceitação do formulário postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
+| *Fluxo Principal* | 1c. O cliente acessa a agenda do Worker <br>2c. O sistema informa por meio de um calendário as datas e horarios de disponibilidade do Worker <br>3c. O cliente seleciona a(s) data(s) e hora(s) desejada(s) <br>4c. O cliente faz um breve resumo sobre o serviço que deseja que seja feito, com opção de inserir imagens caso necessário <br>5c. O sistema envia ao Worker as informações sobre o serviço que o cliente quer contratar |
+| *Fluxo Alternativo* | 1a. O cliente é contatado a partir da aceitação de seu formulário postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
 | *Fluxo de Exceção* | 1e. O cliente seleciona uma data e/ou horário indisponíveis para o Worker. <br>2e. Retorna ao passo 3 do fluxo principal |
 
 | Identificação | UC-05 Verificar Serviço |
 | ---------------- | ------------------------------ |
 | *Função* | Analisar o resumo/formulário do cliente |
-| *Atores* | Worker |
+| *Atores* | Worker / Worker Premium |
 | *Pré-Condição* | Worker deve selecionar um formulário (Worker Premium) ou receber uma proposta de serviço |
 | *Pós-Condição* | Acesso ao formulário / resumo do cliente |
-| *Fluxo Principal* | 1. O Worker recebe o resumo enviado pelo cliente que deseja contratar seus serviços <br>2. O Worker acessa e verifica o resumo <br>3. O Worker aceita o serviço |
-| *Fluxo Alternativo* | 4.1. O Worker Premium acessa o formulário que escolheu de certo cliente <br>4.2. O Worker verifica o formulário <br>4.3 Retorna ao item 3 do Fluxo Principal |
-| *Fluxo de Exceção* | 5.1. O Worker não aceitar o pedido de serviço do cliente. <br> 5.2. O Worker Premium decidir não pegar o serviço que encontrou <br>5.3 O Worker não responder ao pedido do cliente dentro de 24 horas |
+| *Fluxo Principal* | 1w. O Worker recebe o(s) resumo(s) enviado(s) pelo(s) cliente(s) que deseja contratar seus serviços <br>2w. O Worker acessa e verifica o(s) resumo(s) <br>3w. O Worker aceita o(s) serviço(s) |
+| *Fluxo Alternativo* | 1a. O Worker Premium acessa o formulário que escolheu de certo cliente <br>2a. O Worker verifica o formulário <br>3a Retorna ao item 3 do Fluxo Principal |
+| *Fluxo de Exceção* | 1.1e. O Worker não aceitar o pedido de serviço do cliente. <br> 1.2e. Retorna ao passo 1 do fluxo principal <br><br>2.1e. O Worker não responder ao pedido do cliente dentro de 24 horas <br> 2.2e. Retorna ao passo 1 do fluxo principal |
 
 | Identificação | UC-06 Orçamento |
 | ---------------- | ------------------------------ |
@@ -55,8 +55,8 @@
 | *Pré-Condição* | Worker deve aceitar o serviço |
 | *Pós-Condição* | Contato direto entre o Worker e o cliente |
 | *Fluxo Principal* | 1. O Worker fornece um orçamento fixo ao cliente <br>2. O cliente avalia o orçamento proposto pelo Worker <br>3. O cliente aprova o orçamento |
-| *Fluxo Alternativo* | 4. O Worker fornece um orçamento prévio ao cliente, que permite que sejam feitas cobranças adicionais opcionais <br>5. O sistema informa ao cliente que um orçamento prévio conta com possiveis custos adicionais no preço final <br>6. Retorna ao item 2 do Fluxo Principal |
-| *Fluxo de Exceção* | 7.1. O cliente não aceitar o orçamento proposto pelo Worker. <br> 7.2. Retorna ao item 1 do Fluxo Principa ou ao item 4 do Fluxo Alternativo |
+| *Fluxo Alternativo* | 1a. O Worker fornece um orçamento prévio ao cliente, que permite que sejam feitas cobranças adicionais opcionais <br>2a. O sistema informa ao cliente que um orçamento prévio conta com possíveis custos adicionais no preço final <br>3a. Retorna ao item 2 do Fluxo Principal |
+| *Fluxo de Exceção* | 1e. O cliente não aceitar o orçamento proposto pelo Worker. <br> 2e. O sistema informa que ao Worker que o cliente rejeitou o orçamento <br> 3e. Retorna ao item 1 do Fluxo Principal ou ao item 4 do Fluxo Alternativo |
 
 | Identificação | UC-07 Finalização serviço |
 | ---------------- | ------------------------------ |
@@ -65,8 +65,8 @@
 | *Pré-Condição* | Serviço contratado deve ter sido finalizado |
 | *Pós-Condição* | Cliente pagar o Worker pelo serviço prestado |
 | *Fluxo Principal* | 1. O Worker finaliza o serviço contratado pelo cliente <br>2. O cliente verifica se o serviço foi concluido <br>3. O Worker faz a cobrança do orçamento para o cliente, pelo próprio app <br>4. O cliente realiza o pagamento ao Worker <br>5. O Worker informa ao app que o serviço foi finalizado <br>6. O sistema coloca o serviço como finalizado |
-| *Fluxo Alternativo* | 7. O Worker fornece a descrição dos custos adicionais <br>8. O Worker envia ao cliente o orçamento final, já com os custos adicionais e sua descrição <br>9. O cliente verifica o custo final junto a descrição das cobranças adicionais <br>10. Retorna ao item 2 do Fluxo Principal |
-| *Fluxo de Exceção* | 11.1. O Worker não ter finalizado o serviço <br> Retorna ao item 1 do fluxo principal <br> 12.1. O cliente não aceitar os custos adicionais cobrados pelo Worker <br> 12.2. O cartão do cliente não funcionar na hora de realizar o pagamento <br> 12.3. Vai até UC-08 Avaliação e Report |
+| *Fluxo Alternativo* | 1a. O Worker fornece a descrição dos custos adicionais <br>2a. O Worker envia ao cliente o orçamento final, já com os custos adicionais e sua descrição <br>3a. O cliente verifica o custo final junto a descrição das cobranças adicionais <br>4a. Retorna ao item 4 do Fluxo Principal |
+| *Fluxo de Exceção* | 1.1e. O Worker não ter finalizado o serviço <br>1.2e. Retorna ao item 1 do fluxo principal <br><br> 2.1e. O pagamento do cliente não ser aprovada e não houver outra maneira de pagar <br> 2.2e. Vai até UC-08 Avaliação e Report |
 
 | Identificação | UC-08 Avaliação e Report |
 | ---------------- | ------------------------------ |
@@ -74,6 +74,6 @@
 | *Atores* | Worker e cliente |
 | *Pré-Condição* | Sistema deve já estar considerando o serviço como finalizado |
 | *Pós-Condição* | Avaliar ou reportar Worker/Cliente |
-| *Fluxo Principal* | 1.1. O cliente é levado a parte de avaliação do Worker <br>1.2. O Worker é levado a parte de avaliação do cliente <br>2.1. O cliente avalia o Worker de 1 a 5 estrelas, podendo tambem deixar um comentario <br>2.2. O Worker avalia o cliente de 1 a 5 estrelas, podendo tambem deixar um comentario <br>3.1. O Worker recebe a avaliação do cliente <br>3.2. O cliente recebe a avaliação do Worker <br>4.1. O perfil do Worker é atualizado com base na avaliação recebida <br>4.2. O perfil do cliente é atualizado com base na avaliação recebida |
-| *Fluxo Alternativo* | 5.1. O cliente decide pular a avaliação do Worker <br>5.2. O Worker decide pular a avaliação do cliente |
-| *Fluxo de Exceção* | 6.1. O cliente reporta o Worker, justificando seus motivos <br>6.2. O Worker reporta o cliente, justificando seus motivos <br>7. O sistema envia o report para os responsavies pela WorkAround, que irão se aprofundar no assunto e resolver da melhor forma possivel o problema |
+| *Fluxo Principal* | 1c. O cliente é levado a parte de avaliação do Worker <br>2c. O cliente avalia o Worker de 1 a 5 estrelas, podendo também deixar um comentário <br>3c. O cliente recebe a avaliação do Worker <br>4c. O perfil do cliente é atualizado <br><br>1w. O Worker é levado a parte de avaliação do cliente <br>2w. O Worker avalia o cliente de 1 a 5 estrelas, podendo também deixar um comentário <br>3w. O Worker recebe a avaliação do cliente <br>4w. O perfil do Worker é atualizado |
+| *Fluxo Alternativo* | 1a.c. O cliente decide pular a avaliação do Worker <br>2a.c. Retorna ao passo 4c do fluxo principal <br><br>1a.w. O Worker decide pular a avaliação do cliente <br>2a.w. Retorna ao passo 4w do fluxo principal |
+| *Fluxo de Exceção* | 1e.c. O cliente reporta o Worker, justificando seus motivos <br>2e.c O sistema envia o report do cliente para os responsáveis pela WorkAround, que irão se aprofundar no assunto e resolver da melhor forma possível o problema <br>3e.c Retorna ao passo 1c do fluxo principal <br><br>1e.w. O Worker reporta o cliente, justificando seus motivos <br>2e.w. O sistema envia o report do Worker para os responsáveis pela WorkAround, que irão se aprofundar no assunto e resolver da melhor forma possível o problema <br>3e.w Retorna ao passo 1w do fluxo principal |

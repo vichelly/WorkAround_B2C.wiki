@@ -35,7 +35,7 @@
 | *Pré-Condição* | Cliente deve ter selecionado um Worker |
 | *Pós-Condição* | Acesso a agenda do Worker |
 | *Fluxo Principal* | 1c. O cliente acessa a agenda do Worker <br>2c. O sistema informa por meio de um calendário as datas e horarios de disponibilidade do Worker <br>3c. O cliente seleciona a(s) data(s) e hora(s) desejada(s) <br>4c. O cliente faz um breve resumo sobre o serviço que deseja que seja feito, com opção de inserir imagens caso necessário <br>5c. O sistema envia ao Worker as informações sobre o serviço que o cliente quer contratar |
-| *Fluxo Alternativo* | 1a. O cliente é contatado a partir da aceitação de seu formulário postado (UC-03 Procurar Serviços - Fluxo Alternativo) |
+| *Fluxo Alternativo* | 1a. O cliente é contatado pelo worker que aceitou o seu formulário postado préviamente (Criado no "UC-03 Procurar Serviços - Fluxo Alternativo") |
 | *Fluxo de Exceção* | 1e. O cliente seleciona uma data e/ou horário indisponíveis para o Worker. <br>2e. Retorna ao passo 3 do fluxo principal |
 
 | Identificação | UC-05 Verificar Serviço |

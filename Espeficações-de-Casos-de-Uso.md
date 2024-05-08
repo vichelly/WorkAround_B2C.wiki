@@ -56,7 +56,7 @@
 | *Pós-Condição* | Contato direto entre o Worker e o cliente |
 | *Fluxo Principal* | 1. O Worker fornece um orçamento fixo ao cliente <br>2. O cliente avalia o orçamento proposto pelo Worker <br>3. O cliente aprova o orçamento |
 | *Fluxo Alternativo* | 1a. O Worker fornece um orçamento prévio ao cliente, que permite que sejam feitas cobranças adicionais opcionais <br>2a. O sistema informa ao cliente que um orçamento prévio pode incluir possíveis custos adicionais no preço final. <br>3a. O cliente decide se aceita o orçamento prévio com os custos adicionais. Retorna ao item 2 do Fluxo Principal |
-| *Fluxo de Exceção* | 1e. O cliente não aceitar o orçamento proposto pelo Worker. <br> 2e. O sistema informa que ao Worker que o cliente rejeitou o orçamento <br> 3e. Retorna ao item 1 do Fluxo Principal ou ao item 1 do Fluxo Alternativo |
+| *Fluxo de Exceção* | 1e. O cliente não aceitar o orçamento proposto pelo Worker. <br> 2e. O sistema informa que ao Worker que o cliente rejeitou o orçamento <br> 3e. Retorna ao item 1 do Fluxo Principal ou ao item 1a do Fluxo Alternativo |
 
 | Identificação | UC-07 Finalização serviço |
 | ---------------- | ------------------------------ |

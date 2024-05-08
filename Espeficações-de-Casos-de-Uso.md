@@ -64,9 +64,9 @@
 | *Atores* | Worker e cliente |
 | *Pré-Condição* | Serviço contratado deve ter sido finalizado |
 | *Pós-Condição* | Cliente pagar o Worker pelo serviço prestado |
-| *Fluxo Principal* | 1. O Worker finaliza o serviço contratado pelo cliente <br>2. O cliente verifica se o serviço foi concluido <br>3. O Worker faz a cobrança do orçamento para o cliente, pelo próprio app <br>4. O cliente realiza o pagamento ao Worker <br>5. O Worker informa ao app que o serviço foi finalizado <br>6. O sistema coloca o serviço como finalizado |
+| *Fluxo Principal* | 1. O Worker finaliza o serviço contratado pelo cliente <br>2. O cliente verifica se o serviço foi concluido <br>3. O Worker envia a cobrança do orçamento para o cliente pelo app. <br>4. O cliente realiza o pagamento ao Worker <br>5. O Worker informa ao app que o serviço foi finalizado <br>6. O sistema coloca o serviço como finalizado |
 | *Fluxo Alternativo* | 1a. O Worker fornece a descrição dos custos adicionais <br>2a. O Worker envia ao cliente o orçamento final, já com os custos adicionais e sua descrição <br>3a. O cliente verifica o custo final junto a descrição das cobranças adicionais <br>4a. Retorna ao item 4 do Fluxo Principal |
-| *Fluxo de Exceção* | 1.1e. O Worker não ter finalizado o serviço <br>1.2e. Retorna ao item 1 do fluxo principal <br><br> 2.1e. O pagamento do cliente não ser aprovada e não houver outra maneira de pagar <br> 2.2e. Vai para "1e.w." do "UC-08 Avaliação e Report" |
+| *Fluxo de Exceção* | 1.1e. O Worker não ter finalizado o serviço <br>1.2e. Retorna ao item 1 do Fluxo Principal para o Worker finalizar o serviço. <br><br> 2.1e. O pagamento do cliente não ser aprovada e não houver outra maneira de pagar <br> 2.2e. Vai para "1e.w." do "UC-08 Avaliação e Report" |
 
 | Identificação | UC-08 Avaliação e Report |
 | ---------------- | ------------------------------ |

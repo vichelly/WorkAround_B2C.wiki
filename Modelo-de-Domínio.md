@@ -14,7 +14,7 @@
 | *Agendamento* | A classe Agendamento é onde o Cliente irá escolher a data e hora que deseja que o trabalho seja realizada. O Agendamento é enviado ao Worker; |
 | *Validação* | A classe Validação é para o Worker verificar a descrição, data e hora do(s) pedido(s) enviado(s) ou postado(s) a ele. A Validação permite Aprovação; |
 | *Aprovação* | A classe Aprovação permite o Worker aceitar o(s) pedido(s) enviado(s) ou postado(s). Aprovação permite Comunicação; Aprovação cria Orçamento; |
-| *Comunicação* | A classe Comunicação permite que o Worker e o Cliente tenham contato entre si por meio de mensagens no próprio app |
+| *Comunicação* | A classe Comunicação permite que o Worker e o Cliente tenham contato entre si por meio de mensagens no próprio app; |
 | *Orçamento* | A classe Orçamento é onde o Worker vai criar um orçamento para o pedido do cliente colocando o valor e descrição. O Orçamento pode ser Orçamento Prévio; |
 | *Orçamento Prévio* | A classe Orçamento Prévio permite ao Worker criar um orçamento com um valor prévio, que pode conter custos adicionais durante o serviço, os quais devem ser justificados. |
 | *Finalização* | A classe Finalização é responsável pela finalização do serviço, que deve ser aprovada por ambos Worker e Cliente; A Finalização realiza o Pagamento; |

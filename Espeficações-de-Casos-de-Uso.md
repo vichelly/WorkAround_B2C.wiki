@@ -24,9 +24,9 @@
 | *Atores* | Cliente e Worker Premium |
 | *Pré-Condição* | Cliente/Worker deve estar logado |
 | *Pós-Condição* | Acessar catalogo para procura de serviços |
-| *Fluxo Principal* | 1c. O cliente acessa o catalogo de serviços <br>2c. O cliente filtra pelo serviço que esta procurando <br>3c. O cliente seleciona o perfil do Worker que mais lhe interessou <br>4c. O sistema fornece ao cliente acesso ao perfil do Worker <br><br>1w. O Worker Premium acessa o catalogo de serviços sendo requisitados por clientes que sejam compatíveis com sua área de atuação  <br>2w. O Worker filtra pelo tipo de serviço que deseja fornecer <br>3w. O Worker seleciona o perfil do contratante do serviço que mais lhe interessou  <br>4w. O sistema fornece ao Worker acesso ao perfil do cliente |
-| *Fluxo Alternativo* | 1a. O cliente acessa seu perfil e seleciona a opção Serviços Postados <br>2a. Dentro de Serviços Postados, o cliente seleciona o + no canto da tela <br>3a. O cliente cria um formulário detalhado, especificando o serviço que ele precisa que seja feito, assim como datas e horas de disponibilidade <br>4a. O sistema posta o formulário do cliente para que Workers Premium possam ver <br>5a. Retorna ao passo 1 do fluxo principal |
-| *Fluxo de Exceção* | 1e.c. O cliente escolhe algum tipo de serviço que não haja nenhum Worker realizando <br>2e.c. Retorna ao passo 1c do Fluxo Principal <br><br>1e.w. O Worker Premium acessa a parte de serviços postado e não haja nenhum serviço para sua área de atuação <br>2e.w. Retorna ao passo 1w do Fluxo Principal |
+| *Fluxo Principal* | 1c. O cliente acessa o catalogo de serviços <br>2c. O cliente filtra pelo serviço que esta procurando <br>3c. O cliente seleciona o perfil do Worker que mais lhe interessou <br>4c. O sistema fornece ao cliente acesso ao perfil do Worker <br><br>1w. O Worker Premium acessa o catalogo premium <br>2w. O Worker filtra pelo tipo de serviço que deseja fornecer <br>3w. O Worker seleciona o perfil do contratante do serviço que mais lhe interessou <br>4w. O sistema fornece ao Worker acesso ao perfil do cliente |
+| *Fluxo Alternativo* | 1a. O cliente acessa seu perfil e seleciona a opção Serviços Postados <br>2a. Dentro de Serviços Postados, o cliente seleciona o + no canto da tela <br>3a. O cliente cria um formulário detalhado, especificando o serviço que ele precisa que seja feito, assim como datas e horas de disponibilidade <br>4a. O sistema posta o formulário do cliente no catalogo premium para que Workers Premium possam ver <br>5a. Retorna ao passo 1 do fluxo principal |
+| *Fluxo de Exceção* | 1e.c. O cliente escolhe algum tipo de serviço que não haja nenhum Worker realizando <br>2e.c. Retorna ao passo 1c do Fluxo Principal <br><br>1e.w. O Worker Premium filtre um tipo de serviço que não haja demanda de clientes <br>2e.w. Retorna ao passo 1w do Fluxo Principal |
 
 | Identificação | UC-04 Agendar Serviço |
 | ---------------- | ------------------------------ |
@@ -55,7 +55,7 @@
 | *Pré-Condição* | Worker deve aceitar o serviço |
 | *Pós-Condição* | Contato direto entre o Worker e o cliente |
 | *Fluxo Principal* | 1. O Worker fornece um orçamento fixo ao cliente <br>2. O cliente avalia o orçamento proposto pelo Worker <br>3. O cliente aprova o orçamento |
-| *Fluxo Alternativo* | 1a. O Worker fornece um orçamento prévio ao cliente, que permite que sejam feitas cobranças adicionais opcionais <br>2a. O sistema informa ao cliente que um orçamento prévio pode incluir possíveis custos adicionais no preço final. <br>3a. O cliente decide se aceita o orçamento prévio com os custos adicionais. Retorna ao item 2 do Fluxo Principal |
+| *Fluxo Alternativo* | 1a. O Worker fornece um orçamento prévio ao cliente, que permite que sejam feitas cobranças adicionais opcionais <br>2a. O sistema informa ao cliente que um orçamento prévio pode incluir possíveis custos adicionais no preço final <br>3a. O cliente decide se aceita o orçamento prévio com os custos adicionais <br>4a. Retorna ao item 2 do Fluxo Principal |
 | *Fluxo de Exceção* | 1e. O cliente não aceitar o orçamento proposto pelo Worker. <br> 2e. O sistema informa que ao Worker que o cliente rejeitou o orçamento <br> 3e. Retorna ao item 1 do Fluxo Principal ou ao item 1a do Fluxo Alternativo |
 
 | Identificação | UC-07 Finalização serviço |

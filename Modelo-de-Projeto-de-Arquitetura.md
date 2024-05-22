@@ -12,7 +12,7 @@
 # UC-06 - Orçamento # 
 
 ![image](https://github.com/vichelly/WorkAround_B2C/assets/92118734/54acbf23-00ff-4469-a7ea-52c0aa51d87b)
-![image](https://github.com/vichelly/WorkAround_B2C/assets/92118734/83b83fa4-54d4-4167-848c-865885caa9a4)
+![image](https://github.com/vichelly/WorkAround_B2C/blob/master/Captura%20de%20tela%202024-05-22%20190945.png)
 
 # UC-07 - Finalização Serviço # 
 # UC-08 - Avaliação e Report # 
